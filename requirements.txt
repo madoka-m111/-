@@ -1,0 +1,13 @@
+torch>=2.0
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+pyarrow>=14.0
+tqdm>=4.65
+sacrebleu==2.5.1
+transformers==4.46.3
+tokenizers==0.20.3
+huggingface_hub>=0.26,<1.0
+safetensors>=0.4.1
+bert-score==0.3.13
+portalocker>=2.0

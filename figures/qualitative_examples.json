@@ -1,0 +1,38 @@
+[
+  {
+    "source": "two indian men participating in a ceremony",
+    "reference": "zwei indische männer nehmen an einer zeremonie teil",
+    "rnn": "zwei alte männer arbeiten in einem <unk>",
+    "rnn_attn": "zwei alte männer arbeiten in einem <unk>",
+    "transformer": "zwei indische männer nehmen an einer zeremonie teil",
+    "bleu": {
+      "rnn": 5.669791110976001,
+      "rnn_attn": 5.669791110976001,
+      "transformer": 100.00000000000004
+    }
+  },
+  {
+    "source": "a guy wearing a white shirt is playing a white guitar",
+    "reference": "ein typ in einem weißen hemd spielt auf einer weißen gitarre",
+    "rnn": "ein mann in weißem hemd spielt gitarre",
+    "rnn_attn": "ein mann in einem weißen hemd spielt auf einer weißen gitarre",
+    "transformer": "ein mann in einem weißen hemd spielt auf einer weißen gitarre",
+    "bleu": {
+      "rnn": 9.326783751758994,
+      "rnn_attn": 80.70557274927978,
+      "transformer": 80.70557274927978
+    }
+  },
+  {
+    "source": "people look on as participants in a marathon pass by",
+    "reference": "leute sehen zu während marathonläufer vorbeilaufen",
+    "rnn": "personen schauen sich in einem <unk> an",
+    "rnn_attn": "leute schauen sich an einem sonnigen tag in der ferne",
+    "transformer": "mehrere personen betrachten bei einem marathon bei einem marathon vorbei",
+    "bleu": {
+      "rnn": 0.0,
+      "rnn_attn": 4.196114906296549,
+      "transformer": 0.0
+    }
+  }
+]
