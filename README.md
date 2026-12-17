@@ -16,8 +16,7 @@ code/
 data/multi30k/     # 作业提供的数据集（train / validation / test）
 checkpoints/       # 训练产物：best.pt、history.json、metrics_*.json、predictions_*.json
 figures/           # 报告用图与统计结果
-report.docx        # 由实验报告模板生成的最终报告（提交时导出为 report.pdf）
-make_report.py     # 读取实验结果并填充报告模板
+report.pdf         # 由实验报告模板生成的最终报告
 requirements.txt
 ```
 
